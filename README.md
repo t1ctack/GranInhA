@@ -71,23 +71,9 @@ Os valores no GranInhA são **fictícios e simbólicos** — o app **não se con
 
 ## Capturas de tela
 
-<!--
-  Insira as imagens da aplicação aqui antes de publicar o README.
-  Sugestão de conteúdo: Dashboard, Chat (fluxo de confirmação), Extrato com filtros,
-  tela de Metas e tela de Desafios — nos dois temas (claro/escuro), se possível.
+![Painel do GranInhA com saldo, evolução e gastos do mês](docs/painel.webp)
 
-  Exemplo de bloco para cada captura:
-
-  ### Dashboard
-  ![Dashboard do GranInhA](docs/screenshots/dashboard.png)
-
-  ### Chat com linguagem natural
-  ![Chat do GranInhA](docs/screenshots/chat.png)
-
-  ### Metas e Desafios
-  ![Metas](docs/screenshots/goals.png)
-  ![Desafios](docs/screenshots/challenges.png)
--->
+Tela com dados de exemplo. Dá para conversar com o interpretador no [portfólio](https://t1ctack.github.io/#graninha).
 
 ## Tecnologias
 
