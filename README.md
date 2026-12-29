@@ -133,6 +133,7 @@ Outros scripts disponíveis:
 npm run build     # build de produção
 npm run preview   # serve o build localmente
 npm run lint      # eslint
+npm test          # testes do interpretador do chat
 ```
 
 ## Créditos
